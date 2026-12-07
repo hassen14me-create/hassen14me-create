@@ -20,5 +20,5 @@ n8n · Groq · Supabase · Ollama · model fine-tuning (Whisper, Gemma, F5-TTS) 
 
 ## Contact
 
-- LinkedIn: <your LinkedIn link>
+- LinkedIn: [linkedin.com/in/hassan-al-marhoon](https://www.linkedin.com/in/hassan-al-marhoon)
 - Email: hassen14me@gmail.com
